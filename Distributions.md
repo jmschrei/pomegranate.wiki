@@ -1,6 +1,6 @@
 ## Probability Distributions
 
-pomegranate has natively implemented many distributions and kernel densities, and has made it extremely easy for you to define your own on the fly!
+pomegranate has natively implemented many distributions and kernel densities, and allows you to define your own distributions on the fly (though this is not as simple as it has been in the past).
 
 The current list of distributions, and their parameters, are as follows:
 
